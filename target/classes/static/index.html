@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Todo Application</h1>
+        
+        <div class="todo-form">
+            <input type="text" id="todoTitle" placeholder="Todo title..." required>
+            <input type="text" id="todoDescription" placeholder="Description...">
+            <button onclick="addTodo()">Add Todo</button>
+        </div>
+        
+        <div class="todo-list" id="todoList">
+            <!-- Todos will be loaded here -->
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
